@@ -1,77 +1,95 @@
-> Currently, irostub infrastructure system is under maintenance.
-> 
-> Maintenance is scheduled to be completed in early July.
-> 
-> roxy blog, discord bots, online code runner, ironas and so on...
->
-> Hang in there. It's almost finished.
+<div align="center">
 
+# 니로 · irostub
 
-## Portfolio (**under construction**)
-<a href="https://bc.nirobase.me"> ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) 
-</a>
+**Product Engineer** · Seoul, Republic of Korea
 
-### Use Languages
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  
-_Most Use. JAVA_
+탄탄한 기본 위에서 이상을 실현하고, 오래 가꿔 가는 제품을 만듭니다
 
-### Use Framework
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)  
-_Most Use. SPRING, BOOTSTRAP_
+[![Portfolio](https://img.shields.io/badge/Portfolio-info.nirobase.me-f5c542?style=flat-square&labelColor=0a0a0b)](https://info.nirobase.me)
+[![Blog](https://img.shields.io/badge/Blog-nirobase.me-f5c542?style=flat-square&labelColor=0a0a0b)](https://nirobase.me)
 
-<details>
-<summary style="font-weight:bold;">Read More?</summary>
-<div>
-
-### Use Platforms & Library
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-_Most Use. THYMELEAF_
-
-### Use Database
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Build Tools
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)  
-_Also, Maven_
-### Use IDEs
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)  
-_Most Use. IntellijIDEA_
-
-### Version Control
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-### Hosting
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-  
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Firostub&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=true)](https://hits.seeyoufarm.com)
-  
 </div>
-</details>
 
-## Job
-|When|What|Do|
-|-----|-----|---|
-2025.09 ~ | Blaybus | NodeJS
-2022.03 ~ 2025.08 |![whatap](https://github.com/irostub/irostub/blob/master/resources/w-o-i.png) 와탭랩스 Server Engineer | Java
-2021.11 ~ 2022.05 |![unit](https://cdn.imweb.me/thumbnail/20211001/5dac41eb849ac.png) 유닛소프트 코딩학원(송파) 강사|Java, C, Python
-2021.02 ~ 2021.07 | 인조이웍스 개발팀 BE | Java, Spring, MyBatis
-2018.11 ~ 2021.02 | 교내 부설 연구소 MESS 연구원| BE, C++, Java
+---
 
-## Drop me a line
-<a href="https://discord.gg/FJn9Q9zVJj">![Discord](https://img.shields.io/badge/%23irostub-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)
-</a>
+## About
 
-## Github Trophy
+아이디어가 사람들이 쓰는 서비스가 되기까지, 처음부터 끝까지 함께하는 프로덕트 엔지니어입니다.
 
-![trophy](https://github-profile-trophy.vercel.app/?username=irostub&row=1&column=5&theme=flat&margin-w-0)
+제가 가장 기쁜 순간은 만든 것이 누군가에게 실제로 쓰일 때입니다. 그래서 사용자가 얻는 가치를 기준으로 무엇을 만들지 고릅니다.
 
-## Github Info
+오락실을 찾는 사람들을 위한 서비스, 회의실에서 바로 쓰는 사다리와 돌림판처럼, 누군가의 하루를 조금이라도 편하게 할 수 있는 제품을 좋아합니다. 회사에서는 고객사의 대규모 클러스터를 지키는 모니터링 기능을 만들었고, 개인적으로는 매일 쓰이는 작은 웹 서비스들을 만들고 운영합니다.
 
-<div>
-  <img  src="https://github-readme-stats.vercel.app/api/top-langs/?username=irostub&langs_count=8&exclude_repo=Example-deep-learning-from-scratch&layout=compact&line_height=24&hide_border=true&title_color=d88e82&card_width=280">
-  <img  src="https://github-readme-stats.vercel.app/api?username=irostub&line_height=24&hide_border=true&title_color=d88e82">
-  <div>
-<!--   <img src="https://github-readme-stats.vercel.app/api/wakatime?username=irostub&layout=compact&hide_border=true&title_color=d88e82&card_width=417"> -->
- </div>
- </div>
+크든 작든, 오래 사랑받는 제품을 만드는 것이 목표입니다.
+
+| Focus | Stack | Since |
+|---|---|---|
+| Full-Stack · Kubernetes · Automation | Java · Go · Spring | 2018 |
+
+| **5+** | **5×** | **90%** |
+|:---:|:---:|:---:|
+| years building software | faster distributed query | agent load cut |
+
+## Projects
+
+| | | |
+|---|---|---|
+| **[GorakuList](https://www.gorakulist.kr)** | 오락실 찾기 웹 서비스 | 오락실 매니아를 위한 오락실 검색 서비스. 2023년 출시 때 백엔드와 인프라를 맡았고, 2026년 서비스를 다시 열어 운영하고 있습니다. |
+| **[Lotto Monitoring](https://lotto.nirobase.me)** | 로또 6/45 통계 서비스 | 회차 데이터를 매주 자동 수집해 저장하고, 번호별 통계와 추천 번호를 보여줍니다. |
+| **[Cron Visualizer](https://cron.nirobase.me)** | 크론 표현식 시각화 | 크론 표현식을 달력 · 목록 · 타임라인으로 펼쳐 다음 실행 시각을 보여줍니다. 5/6/7자리 형식과 Quartz를 지원하고, SEO를 위해 정적 HTML을 미리 생성합니다. |
+| **[사다리타기](https://sadari.nirobase.me)** | 온라인 사다리 게임 | 참가자와 결과를 넣으면 공정한 무작위 사다리로 당번 · 순서 · 역할을 정해 줍니다. |
+| **[돌려돌려 돌림판](https://dolimban.nirobase.me)** | 온라인 랜덤 추첨기 | 이름을 넣고 돌림판을 돌려 당첨자를 정합니다. 발표자 선정, 경품 추첨에 씁니다. |
+| **[Steam Discount Tracker](https://github.com/irostub/steam_discount_tracker_for_discord)** | 스팀 할인 알림 봇 | 스팀 할인 목록을 주기적으로 스냅샷해 새 할인이 생기면 Discord 웹훅으로 알립니다. OS · 아키텍처별 실행 파일로 배포합니다. |
+
+## Experience
+
+**Freelance** · Instructor · 2026.01 — Present  
+Spring Boot와 Java를 주제로 강의하고 개발자를 멘토링합니다.
+
+**어치브모먼트 (Blaybus)** · Product Engineer · 2025.09 — 2025.11  
+Node.js 기반 백엔드 개발.
+- 현대차 보안 요건 달성으로 고객사 계약 유지에 기여
+
+**와탭랩스 WhaTap Labs** · Server Engineer · 2022.03 — 2025.08  
+모니터링 SaaS의 쿠버네티스·컨테이너 모니터링 핵심 기능을 개발하고 사내 인프라를 구성했습니다.
+- 오픈 메트릭(Prometheus 데이터 통합) 기획부터 출시까지 주도
+- 분산 데이터 조회 기능으로 조회 속도 5배 개선
+- 대규모 클러스터 에이전트 부하 90% 절감 (2000m → 150m CPU)
+- kube-apiserver · etcd · kube-scheduler 모니터링 개발
+- 수집기 이미지 크기 55.7% 축소
+- WhaTap Kubernetes Day 세션 발표 (150명+), Kubernetes Hands-on Lab 진행
+
+**유닛소프트 코딩학원** · Programming Instructor · 2021.11 — 2022.05  
+초등학생부터 대학생까지 Java, Python, C++ 기초와 알고리즘을 가르쳤습니다.
+- 한국 정보 올림피아드(KOI) 준비 지도
+
+**인조이웍스** · Product Engineer · 2021.02 — 2021.07  
+Java · Spring 기반 서비스 백엔드 개발.
+- 정산 엑셀 출력 자동화
+- 포인트 환전 동시성 문제를 락으로 해결하고 JMeter로 검증
+
+**대진대학교 마이크로임베디드시스템 연구소 (MESS)** · Researcher · 2018.11 — 2021.02  
+산학협력 의뢰 프로젝트를 수행했습니다.
+- Qt 기반 크로스 플랫폼 DID(디지털 정보 디스플레이) 프로토타입 개발
+
+## Skills
+
+| | |
+|---|---|
+| **Languages** | Java · Go · TypeScript · JavaScript · Python · C++ |
+| **Backend** | Spring Boot · Spring Security · Spring Data JPA · Node.js · JUnit 5 |
+| **Data** | PostgreSQL · MySQL · MariaDB · Redis |
+| **Infra & Ops** | Kubernetes · Docker · Helm · AWS · EKS · Nginx · GitHub Actions · Prometheus · Grafana |
+
+## Credentials
+
+- **2023** · CKA (Certified Kubernetes Administrator) — Linux Foundation
+- **2021** · 컴퓨터공학과 졸업 (전공 평점 4.15) — 대진대학교
+- **2019** · 성적우수장학상 · 학습역량강화장학상 — 대진대학교
+- **2015** · 정보기술자격 ITQ — 한국생산성본부
+
+## Contact
+
+[![GitHub](https://img.shields.io/badge/GitHub-irostub-f5c542?style=flat-square&logo=github&logoColor=white&labelColor=0a0a0b)](https://github.com/irostub)
+[![Blog](https://img.shields.io/badge/Blog-nirobase.me-f5c542?style=flat-square&labelColor=0a0a0b)](https://nirobase.me)
